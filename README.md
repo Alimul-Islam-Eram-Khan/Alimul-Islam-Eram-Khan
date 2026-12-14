@@ -54,7 +54,7 @@
   <a href="https://www.linkedin.com/in/alimul-islam-eram-khan" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/Alimul-Islam-Eram-Khan" target="_blank">
+  <a href="https://eram-khan-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </div>
